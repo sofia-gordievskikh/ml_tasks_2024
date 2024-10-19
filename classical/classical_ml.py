@@ -19,5 +19,3 @@ for name, model in [("logreg", logreg), ("forest", forest)]:
     model.fit(X_train, y_train)
     pred = model.predict(X_test)
     print(name, accuracy_score(y_test, pred))
-
-# TODO: add grid search later

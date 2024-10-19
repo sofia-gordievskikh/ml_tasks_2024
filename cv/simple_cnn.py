@@ -5,7 +5,7 @@ from torch.utils.data import DataLoader, TensorDataset
 
 torch.manual_seed(11)
 
-# фейковые картинки, тут главное проверить форму для cnn
+# синтетический набор по условию задачи
 X = torch.randn(120, 1, 16, 16)
 y = (X.mean(dim=(1, 2, 3)) > 0).long()
 
@@ -34,5 +34,3 @@ for epoch in range(3):
         opt.step()
         total_loss += float(loss)
     print("epoch", epoch, total_loss)
-
-# TODO: заменить случайные данные на mnist/cifar

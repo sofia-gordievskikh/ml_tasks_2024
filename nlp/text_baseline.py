@@ -31,5 +31,3 @@ pipe.fit(X_train, y_train)
 pred = pipe.predict(X_test)
 
 print(classification_report(y_test, pred, zero_division=0))
-
-# TODO: нормальный датасет и русский текст
