@@ -22,3 +22,23 @@
 `TfidfVectorizer + LogisticRegression` и вывести отчет по метрикам.
 
 Файл: `nlp/text_baseline.py`.
+
+## Дополнительные notebooks
+
+Новые задания лежат в `tasks/`. В каждой папке один `task.ipynb`: внутри
+условие, код решения, метрики и короткий вывод.
+
+| N | Тема | Сложность |
+|---|---|---|
+| 01 | pandas clean | easy |
+| 02 | train/test split | easy |
+| 03 | linear regression | easy |
+| 04 | logistic regression | easy |
+| 05 | tree vs forest | medium |
+| 06 | k-means | medium |
+| 07 | PCA digits | medium |
+| 08 | simple CNN | medium |
+| 09 | TF-IDF text | medium |
+| 10 | torch MLP | hard |
+| 11 | model compare | hard |
+| 12 | error analysis | hard |
